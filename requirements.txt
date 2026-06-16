@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+twilio
+websockets
+deepgram-sdk
+openai
+elevenlabs
+python-dotenv
+asyncio
