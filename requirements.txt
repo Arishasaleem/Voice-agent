@@ -1,9 +1,20 @@
+# Web framework
 fastapi
-uvicorn
-twilio
-websockets
-deepgram-sdk
-openai
+uvicorn[standard]
+
+# Supabase client
+supabase
+
+# Stripe payments
+stripe
+
+# ElevenLabs TTS (kept intact)
 elevenlabs
+
+# LLM providers (kept for future use)
+openai
+groq
+
+# Utilities
 python-dotenv
-asyncio
+httpx
